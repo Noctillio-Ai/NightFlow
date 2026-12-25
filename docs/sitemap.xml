@@ -1,8 +1,45 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://noctillio-ai.github.io/NightFlow/</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
-  <url><loc>https://noctillio-ai.github.io/NightFlow/getting-started.html</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>0.9</priority></url>
-  <url><loc>https://noctillio-ai.github.io/NightFlow/documentation.html</loc><lastmod>2026-11-09</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
-  <url><loc>https://noctillio-ai.github.io/NightFlow/architecture.html</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
-  <url><loc>https://noctillio-ai.github.io/NightFlow/contributing.html</loc><lastmod>2026-11-09</lastmod><changefreq>monthly</changefreq><priority>0.6</priority></url>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://noctillio-ai.github.io/NightFlow/</loc>
+    <lastmod>2026-12-26</lastmod>
+    <image:image>
+      <image:loc>https://noctillio-ai.github.io/NightFlow/app.png</image:loc>
+      <image:title>NightFlow Desktop Dashboard</image:title>
+      <image:caption>NightFlow desktop dashboard showing workspace readiness checks, the current experiment with training-loss chart, best validation and test accuracy, and recent runs</image:caption>
+    </image:image>
+    <image:image>
+      <image:loc>https://noctillio-ai.github.io/NightFlow/screenshots/dashboard-light.webp</image:loc>
+      <image:title>NightFlow Light Theme Dashboard</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://noctillio-ai.github.io/NightFlow/screenshots/experiments.webp</image:loc>
+      <image:title>NightFlow Experiments Comparison Table</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://noctillio-ai.github.io/NightFlow/screenshots/machine-health.webp</image:loc>
+      <image:title>NightFlow Machine Health and GPU Monitoring</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://noctillio-ai.github.io/NightFlow/screenshots/workspace-checks.webp</image:loc>
+      <image:title>NightFlow Workspace Readiness Checks</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://noctillio-ai.github.io/NightFlow/getting-started.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://noctillio-ai.github.io/NightFlow/documentation.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://noctillio-ai.github.io/NightFlow/architecture.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
+  <url>
+    <loc>https://noctillio-ai.github.io/NightFlow/contributing.html</loc>
+    <lastmod>2026-12-26</lastmod>
+  </url>
 </urlset>
