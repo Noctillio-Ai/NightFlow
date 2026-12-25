@@ -1,4 +1,6 @@
 User-agent: *
 Allow: /
+Disallow: /NightFlow/training-configuration.md
+Disallow: /training-configuration.md
 
 Sitemap: https://noctillio-ai.github.io/NightFlow/sitemap.xml

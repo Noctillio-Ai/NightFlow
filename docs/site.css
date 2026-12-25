@@ -9,6 +9,8 @@
 .contribution-grid{grid-template-columns:1fr 1fr}@media(max-width:480px){.contribution-grid{grid-template-columns:1fr}}
 
 .brand-logo{width:34px;height:34px;object-fit:contain;flex-shrink:0}
+.brand picture{display:inline-flex;flex-shrink:0}
+.screenshot picture{display:block}
 
 /* Violet, magenta, and cyan echo the NightFlow camera logo. */
 :root{--violet:#b68aff;--magenta:#f28cfa;--brand-gradient:linear-gradient(115deg,#f28cfa 0%,#b68aff 48%,#6cddff 100%)}
